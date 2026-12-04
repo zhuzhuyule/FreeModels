@@ -1,5 +1,7 @@
 # FreeModels
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E1V62BT4K7)
+
 聚合多家 AI provider 的免费 / 试用模型清单，统一为 OpenAI 兼容 JSON。每天自动同步、跨 provider 模型识别、自动生成文档索引、企业微信变更通知。
 
 🌐 **在线访问**：<https://ofind.cn/FreeModels/>
