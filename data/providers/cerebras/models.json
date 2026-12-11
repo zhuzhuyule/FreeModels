@@ -1,8 +1,8 @@
 {
   "object": "list",
   "provider": "cerebras",
-  "updated_at": "2026-10-15T07:06:30.297Z",
-  "total": 2,
+  "updated_at": "2026-12-11T17:46:29.664Z",
+  "total": 3,
   "data": [
     {
       "id": "gpt-oss-120b",
@@ -63,6 +63,67 @@
         "complex-reasoning"
       ],
       "performance_level": "mid",
+      "estimated_latency": "< 1s"
+    },
+    {
+      "id": "inkling-2-small",
+      "object": "model",
+      "created": 1284260684,
+      "owned_by": "cerebras",
+      "provider": "cerebras",
+      "name": "Inkling 2 Small",
+      "description": "Cerebras: Thinking Machines Lab’s multimodal model for coding, tool use, and general-purpose applications, with configurable reasoning and text and image inputs.",
+      "context_size": 262144,
+      "context_label": "262K",
+      "price_input": 0,
+      "price_output": 0,
+      "is_free": true,
+      "capabilities": [
+        "chat",
+        "text-generation",
+        "reasoning",
+        "vision",
+        "function-calling",
+        "tool-use"
+      ],
+      "tags": [
+        "reasoning",
+        "vision",
+        "text-generation",
+        "tool-use",
+        "code-generation",
+        "chat",
+        "function-calling",
+        "multimodal"
+      ],
+      "is_reasoning": true,
+      "is_multimodal": true,
+      "has_tool_use": true,
+      "free_mechanism": "trial-credits",
+      "free_quota": {
+        "total_credits": 5,
+        "notes": "$5 free credits for new accounts (expire after 30 days); Free Trial tier ~5 RPM per model; no permanently free tier"
+      },
+      "trial_scope": "all",
+      "model_family": "inkling-2-small",
+      "aliases": [],
+      "tier": "large",
+      "speed": "fast",
+      "use_case": [
+        "problem-solving",
+        "logical-analysis",
+        "math",
+        "image-understanding",
+        "visual-q&a",
+        "content-creation",
+        "writing-assistance",
+        "software-development",
+        "code-completion",
+        "conversation",
+        "q&a",
+        "complex-reasoning"
+      ],
+      "performance_level": "high",
       "estimated_latency": "< 1s"
     },
     {

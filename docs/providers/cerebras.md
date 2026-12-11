@@ -21,8 +21,8 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 总模型 | 2 |
-| 免费模型 | 2 |
+| 总模型 | 3 |
+| 免费模型 | 3 |
 | 付费可试用 | 0 |
 
 ## 免费策略
@@ -34,4 +34,5 @@
 | Provider | Model ID | 名称 | 上下文 | 免费类型 | 限制 |
 |---|---|---|---:|---|---|
 | cerebras  | `gpt-oss-120b` | OpenAI GPT OSS | 131K | 试用 credits | 5 credits / $5 free credits for new accounts (expire after 30 days); Free Trial tier ~5 RPM per model; no permanently free tier |
+| cerebras  | `inkling-2-small` | Inkling 2 Small | 262K | 试用 credits | 5 credits / $5 free credits for new accounts (expire after 30 days); Free Trial tier ~5 RPM per model; no permanently free tier |
 | cerebras  | `qwen-3.8-27b` | Qwen 3.8 27B | 66K | 试用 credits | 5 credits / $5 free credits for new accounts (expire after 30 days); Free Trial tier ~5 RPM per model; no permanently free tier |
