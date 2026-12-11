@@ -21,8 +21,8 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 总模型 | 35 |
-| 免费模型 | 35 |
+| 总模型 | 39 |
+| 免费模型 | 39 |
 | 付费可试用 | 0 |
 
 ## 免费策略
@@ -36,6 +36,8 @@ Trial key 永久免费：20 RPM、1000 requests/月，所有模型共享配额�
 | cohere  | `c4ai-aya-expanse-32b` | c4ai-aya-expanse-32b | 128K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `c4ai-aya-vision-32b` | c4ai-aya-vision-32b | 16K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `cohere-transcribe-03-2026` | cohere-transcribe-03-2026 | 33K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
+| cohere  | `cohere-transcribe-2.0` | cohere-transcribe-2.0 | unknown | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
+| cohere  | `cohere-transcribe-2.0-nano` | cohere-transcribe-2.0-nano | unknown | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `command-a-03-2025` | command-a-03-2025 | 288K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `command-a-plus-05-2026` | command-a-plus-05-2026 | 436K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `command-a-reasoning-08-2025` | command-a-reasoning-08-2025 | 289K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
@@ -56,14 +58,16 @@ Trial key 永久免费：20 RPM、1000 requests/月，所有模型共享配额�
 | cohere  | `embed-v4.0` | embed-v4.0 | 8K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `embed-v5.0-fast` | embed-v5.0-fast | 8K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `embed-v5.0-pro` | embed-v5.0-pro | 8K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
-| cohere  | `north-mini-code-1-0` | north-mini-code-1-0 | 436K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
-| cohere  | `north-small-translate-09-2026` | north-small-translate-09-2026 | 33K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
+| cohere  | `north-mini-code-1.0` | north-mini-code-1.0 | 436K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
+| cohere  | `north-small-translate-1.0` | north-small-translate-1.0 | 33K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `parse-v5.0` | parse-v5.0 | 16K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `rerank-english-v3.0` | rerank-english-v3.0 | 4K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `rerank-multilingual-v3.0` | rerank-multilingual-v3.0 | 4K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `rerank-v3.5` | rerank-v3.5 | 4K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `rerank-v4.0-fast` | rerank-v4.0-fast | 33K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `rerank-v4.0-pro` | rerank-v4.0-pro | 33K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
+| cohere  | `rerank-v5.0-fast` | rerank-v5.0-fast | 33K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
+| cohere  | `rerank-v5.0-pro` | rerank-v5.0-pro | 33K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `tiny-aya-earth` | tiny-aya-earth | 8K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `tiny-aya-fire` | tiny-aya-fire | 8K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
 | cohere  | `tiny-aya-global` | tiny-aya-global | 8K | 限速免费 | 20 RPM / Trial API key: 1,000 requests/month shared across all models (20 RPM); beyond that a paid key is required |
